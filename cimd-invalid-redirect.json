@@ -1,0 +1,16 @@
+{
+  "client_id": "https://kosnstantin.github.io/oca17-cimd-lab/cimd-invalid-redirect.json",
+  "client_name": "OCA17 CIMD Invalid redirect",
+  "redirect_uris": [
+    "http://127.0.0.1:8766/oauth/callback",
+    "http://example.invalid/oauth/callback"
+  ],
+  "token_endpoint_auth_method": "none",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ]
+}
